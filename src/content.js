@@ -7,13 +7,13 @@ import photo from './photo.jpg'
 
 export const profile = {
   name: 'Benjamin Dang',
-  title: 'Marketing Science & Insights',
+  title: 'Strategy & Insights',
   email: 'dangnhathoa01@gmail.com',
   linkedin: 'https://www.linkedin.com/in/hoadang/',
   github: 'https://github.com/BenDang01',
   photo,
   intro: [
-    'I turn research and data into commercial decisions, across brand tracking, campaign effectiveness, segmentation and driver modelling. I have worked in insights and consulting in Sydney and Ho Chi Minh City.',
+    'I turn research and data into commercial decisions, across brand tracking, campaign effectiveness, segmentation and consumer strategy. I have worked in insights and consulting in Sydney and Southeast Asia.',
     "Let's connect.",
   ],
 }
@@ -24,9 +24,8 @@ export const cards = [
     label: 'PM @ Dynata',
     heading: 'Current Role',
     items: [
-      'Project Manager, Marketing Science & Corporate Insights (ANZ).',
-      'Campaign measurement, brand tracking and audience analysis.',
-      'Tools: SQL, Python, Tableau, Power BI, SPSS and VBA.',
+      'Project Manager, Marketing Science & Corporate Insights (ANZ)',
+      'Campaign measurement, brand tracking and audience analysis',
     ],
   },
   {
@@ -34,12 +33,12 @@ export const cards = [
     label: 'UNSW Alumnus',
     heading: 'Education',
     items: [
-      'Bachelor of Commerce, Finance and Business Analytics, December 2024.',
-      'UNSW International Student Award.',
-      'UNSW Business School International Pathways Award.',
-      '1st Place: UNSW x EY Climate Ideation Case Competition (2023).',
-      '1st Runner-up: ASEAN Case Competition (2022).',
-      'Finalist: DoorDash Management Consulting Competition (2023).',
+      'Bachelor of Commerce, Finance and Business Analytics, December 2024',
+      'UNSW International Student Award',
+      'UNSW Business School International Pathways Award',
+      '1st Place: UNSW x EY Climate Ideation Case Competition (2023)',
+      '1st Runner-up: ASEAN Case Competition (2022)',
+      'Finalist: DoorDash Management Consulting Competition (2023)',
       'Finalist: P&G CEO Challenge (2022).',
     ],
   },
