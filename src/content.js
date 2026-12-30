@@ -39,7 +39,7 @@ export const cards = [
       '1st Place: UNSW x EY Climate Ideation Case Competition (2023)',
       '1st Runner-up: ASEAN Case Competition (2022)',
       'Finalist: DoorDash Management Consulting Competition (2023)',
-      'Finalist: P&G CEO Challenge (2022).',
+      'Finalist: P&G CEO Challenge (2022)',
     ],
   },
   {
